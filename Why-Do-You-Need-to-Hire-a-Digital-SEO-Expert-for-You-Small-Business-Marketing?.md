@@ -4,7 +4,7 @@ There are a lot of reasons for you to go ahead and hire a digital marketing expe
 
 If the SEO is not right then the entire website will go for a toss because people will not be able to search your website details on Google or any other search engines. Hence, it is important to have a website that should always be Google friendly or any other search engine friendly so, therefore, it is very important to have the right kind of a digital marketing expert in case if you're looking to make a lot of profit through your website.
 
-# Below are some of the reasons for [why you need to hire a digital marketing expert](https://www.seoshark.com.au/digital-marketing-experts/).
+Below are some of the reasons for [why you need to hire a digital marketing expert](https://www.seoshark.com.au/digital-marketing-experts/).
 
 The first important reason for you to hire an SEO expert is that you have to make your website Google friendly and as mentioned earlier SEO experts will be trained on how to go about tweaking and implementing the right kind of strategies to build the right kind of Search Engine Optimisation for all the search engines. So your website will be in the right hands and if you have the right kind of an SEO expert it will definitely increase a lot of traffic to your website and it will generate revenue in turn.
 
